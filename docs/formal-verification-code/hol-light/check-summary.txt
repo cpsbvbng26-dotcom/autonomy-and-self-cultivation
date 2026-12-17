@@ -1,0 +1,7 @@
+proved 1 nobility_no_entailment
+proved 2 nobility_with_bridge
+proved 3 fragmentarian_consistent
+proved 4 sovereign_not_dominating
+proved 5 sovereign_iff_not_dominating
+proved 6 special_case_transitive
+ALL_CORE_THEOREMS_PROVED

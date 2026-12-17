@@ -1,0 +1,28 @@
+Isabelle2025-2
+$ isabelle build -v -o threads=1 -D .
+Started at Thu Dec 17 14:22:03 GMT 2026 (polyml-for-isabelle-2025-1_x86_64-linux on htch-runtime)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64-linux"
+ML_HOME="/nix/store/9l2xl0bfcfpp6zcaf3mia5r3bgcqij96-polyml-for-isabelle-2025-1/bin"
+ML_SYSTEM="polyml-for-isabelle-2025-1"
+ML_OPTIONS="--minheap 1000"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Core
+Running Core ...
+Core: theory Core.Core
+Core: theory Core.Core 100% (1.159s cumulated time)
+Timing Core (1 threads, 1.783s elapsed time, 0.471s cpu time, 0.000s GC time, factor 0.26)
+Finished Core (0:00:05 elapsed time)
+
+Finished at Thu Dec 17 14:22:30 GMT 2026
+0:00:26 elapsed time
+
+real	0m35.689s
+user	0m19.496s
+sys	0m3.870s
+exit=0

@@ -1,0 +1,17 @@
+Agda version 2.8.0.2
+Built with flags (cabal -f)
+ - debug: enable debug printing ('-v' verbosity flags)
+ - optimise-heavily: extra optimisations
+$ agda Core.agda
+Checking Core (agda/Core.agda).
+
+real	0m0.108s
+user	0m0.088s
+sys	0m0.017s
+exit=0
+total 28
+drwxrws--- 1 root nogroup    56 Dec 17 13:59 .
+drwxrws--- 1 root nogroup   144 Dec 17 13:51 ..
+-rw-rw---- 1 root nogroup  2038 Dec 17 13:59 Core.agda
+-rw-rw---- 1 root nogroup 18111 Dec 17 13:59 Core.agdai
+-rw-rw---- 1 root nogroup   294 Dec 17 13:59 check.log
